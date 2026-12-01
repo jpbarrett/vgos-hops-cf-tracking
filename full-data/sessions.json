@@ -2158,5 +2158,6 @@
 {"id":"20261128-c26332","code":"c26332","epoch":"2026-11-28T11:30:00Z","type":"VGOS-INT-C","correlator":"GSI","report_format":"3","stations":["Is","Oe","Ow"],"correlated":{"Is":192,"Oe":96,"Ow":96},"offsets_not_set":[],"cf":"cf/20261128-c26332.txt"},
 {"id":"20261128-b26332","code":"b26332","epoch":"2026-11-28T23:30:00Z","type":"VGOS-INT-B","correlator":"GSI","report_format":"3","stations":["Is","Oe","Ow"],"correlated":{"Is":214,"Oe":107,"Ow":107},"offsets_not_set":[],"cf":"cf/20261128-b26332.txt"},
 {"id":"20261129-c26333","code":"c26333","epoch":"2026-11-29T11:30:00Z","type":"VGOS-INT-C","correlator":"GSI","report_format":"3","stations":["Is","Oe","Ow"],"correlated":{"Is":192,"Oe":96,"Ow":96},"offsets_not_set":[],"cf":"cf/20261129-c26333.txt"},
-{"id":"20261130-m26334","code":"m26334","epoch":"2026-11-30T05:30:00Z","type":"VGOS-INT-M","correlator":"BONN","report_format":"3","stations":["Is","Nn","Ws"],"correlated":{"Is":144,"Nn":144,"Ws":144},"offsets_not_set":[],"cf":"cf/20261130-m26334.txt"}
+{"id":"20261130-m26334","code":"m26334","epoch":"2026-11-30T05:30:00Z","type":"VGOS-INT-M","correlator":"BONN","report_format":"3","stations":["Is","Nn","Ws"],"correlated":{"Is":144,"Nn":144,"Ws":144},"offsets_not_set":[],"cf":"cf/20261130-m26334.txt"},
+{"id":"20261130-s26334","code":"s26334","epoch":"2026-11-30T17:30:00Z","type":"VGOS-INT-S","correlator":"WACO","report_format":"3","stations":["Mg","Ws"],"correlated":{"Mg":75,"Ws":75},"offsets_not_set":[],"cf":"cf/20261130-s26334.txt"}
 ]}
