@@ -1,0 +1,86 @@
+* Fourfit control file for c26297
+
+*==========================================================
+*basic setup
+*==========================================================
+
+sb_win -256.0 256.0
+mb_win -2.0 2.0
+dr_win -5.e-4  5.e-4
+pc_mode multitone
+pc_period 1
+ion_smooth true
+mbd_anchor sbd
+samplers 4 abcdefgh ijklmnop qrstuvwx yzABCDEF
+ref_freq 10680.4
+weak_channel 0.1
+pc_amp_hcode .001
+* general ionosphere search parameters:
+ion_npts 45
+ion_win  -150.0 50.0
+
+
+*==========================================================
+* sampler delays and pc_tonemask
+*==========================================================
+
+if station S
+  pc_tonemask l 4
+
+if station T
+  pc_tonemask dzE 16 16 2
+
+if station I
+  sampler_delay_x -135 -140 -155 -160 
+  sampler_delay_y -135 -150 -155 -160 
+
+if station S
+  sampler_delay_x   95  105   95   90 
+  sampler_delay_y   90  100   95   75 
+
+if station T
+  sampler_delay_x  -25  -15  -20  -35 
+  sampler_delay_y  -30  -25  -35  -45 
+
+
+*==========================================================
+*station pc_phases
+*==========================================================
+if baseline ST
+  skip true
+
+if station I
+  freqs a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F 
+  pc_phases_x abcdefghijklmnopqrstuvwxyzABCDEF  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0 
+* pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF  -30.0  -20.0  -15.0   -5.0   -5.0    0.0  -15.0   -5.0   -5.0  -15.0  -15.0   -5.0  -10.0  -10.0   -5.0  -10.0   -5.0    0.0   -5.0    0.0  -10.0  -10.0   -5.0    0.0  -20.0  -20.0  -10.0  -20.0  -40.0  -25.0  -25.0  -30.0
+  pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF  -16.3  -17.8  -23.9   -5.5   -4.3    2.9  -22.4  -13.8   -8.5  -11.3  -11.8   -8.1   -7.8   -6.2   -5.3   -8.0   -4.9   -7.0   -5.3    1.7   -9.3   -7.8   -5.6   -1.4  -15.2  -18.0   -7.5  -20.9  -40.3  -24.8  -29.4  -34.4
+
+if station S
+  freqs a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F 
+  pc_phases_x abcdefghijklmnopqrstuvwxyzABCDEF   97.9   84.2   73.5   36.1   -3.4  -21.5  -35.4  -47.1   50.8   48.7   47.7   51.0   41.8   38.8   38.5   34.4   39.4   42.5   14.4   48.6   34.5   18.8   14.8   16.0   28.7   30.3   31.6   33.1   25.0   41.6   52.8   45.1
+* pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF  155.0  135.0  110.0   65.0   45.0   35.0   -5.0  -15.0   75.0   70.0   70.0   55.0   35.0   35.0   35.0   20.0   25.0   20.0   20.0    5.0    5.0   10.0    5.0    5.0   30.0   25.0   30.0   40.0   40.0   60.0   55.0   50.0
+  pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF  159.1  134.2  107.8   63.9   46.7   31.9   -3.9  -15.3   76.9   68.9   67.8   56.0   35.3   34.1   34.5   22.0   24.6   20.9   18.4    8.0    2.2    9.6    3.3    7.0   31.6   26.7   33.4   38.7   37.7   59.1   54.5   48.8
+
+if station T
+  freqs a b c d e f g h i j k l m n o p q r s t u v w x 
+  pc_phases_x abcdefghijklmnopqrstuvwxyzABCDEF -168.4 -166.3  -83.5 -131.7   83.1  138.6   86.4  -73.9 -135.0 -133.7 -119.2  177.6 -163.9  179.1 -176.3  174.1  135.2  144.2  130.9 -116.8 -151.0 -139.7 -132.5 -176.4 -160.5 -142.3 -107.0  153.7  141.1 -173.6 -175.2  161.8
+* pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF   70.0 -135.0  -70.0 -135.0   35.0  115.0  175.0 -175.0  -75.0  -95.0  -95.0 -135.0 -150.0 -175.0  175.0  155.0 -100.0  -80.0  -45.0  -35.0  -90.0 -110.0 -120.0 -125.0 -180.0 -175.0  155.0   50.0  170.0 -180.0  160.0  120.0
+  pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF   73.7 -134.6  -71.0 -134.7   36.1  115.4  173.8 -177.0  -75.5  -95.4  -91.4 -132.6 -150.0 -175.5  173.6  152.8 -100.9  -80.7  -48.3  -33.9  -88.1 -111.1 -118.7 -125.4  179.8 -175.9  155.5   47.5  169.9 -179.9  162.7  119.4
+
+if station I
+  pc_delay_x  0.0
+  pc_delay_y 0.034 * (ns) estimated error is +/- 0.002
+  pc_phase_offset_x  0.0 
+  pc_phase_offset_y -43.5 * (deg) estimated error is +/- 5.6
+
+if station S
+  pc_delay_x  0.0
+  pc_delay_y -0.092 * (ns) estimated error is +/- 0.002
+  pc_phase_offset_x  0.0 
+  pc_phase_offset_y -47.1 * (deg) estimated error is +/- 5.8
+
+if station T
+  pc_delay_x  0.0
+  pc_delay_y 1.072 * (ns) estimated error is +/- 0.004
+  pc_phase_offset_x  0.0 
+  pc_phase_offset_y 74.0 * (deg) estimated error is +/- 8.2

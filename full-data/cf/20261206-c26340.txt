@@ -1,0 +1,104 @@
+* Fourfit control file for c26297
+
+*==========================================================
+*basic setup
+*==========================================================
+
+sb_win -256.0 256.0
+mb_win -2.0 2.0
+dr_win -5.e-4  5.e-4
+pc_mode multitone
+pc_period 1
+ion_smooth true
+mbd_anchor sbd
+samplers 4 abcdefgh ijklmnop qrstuvwx yzABCDEF
+ref_freq 10680.4
+weak_channel 0.1
+pc_amp_hcode .001
+* general ionosphere search parameters:
+ion_npts 45
+ion_win  -150.0 50.0
+
+if station T
+ ion_win -200.0 0.0
+
+*==========================================================
+* sampler delays and pc_tonemask
+*==========================================================
+
+if station S
+  pc_tonemask l 4
+
+if station T
+  pc_tonemask dzE 16 16 2
+
+if station I
+  sampler_delay_x -135 -140 -155 -160 
+  sampler_delay_y -135 -150 -155 -160 
+
+if station S
+  sampler_delay_x   95  105   95   90 
+  sampler_delay_y   90  100   95   75 
+
+if station T
+  sampler_delay_x  -25  -15  -20  -35 
+  sampler_delay_y  -30  -25  -35  -45 
+
+
+*==========================================================
+*station pc_phases
+*==========================================================
+if baseline ST
+  skip true
+
+if station I
+  freqs a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F 
+
+if station S
+  freqs a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F 
+
+if station T
+  freqs a b c d e f     i j k l m n o p q r s t u v w x
+
+
+
+
+
+
+if station I
+  pc_phases_x abcdefghijklmnopqrstuvwxyzABCDEF  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0 
+  pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF  -2.9  -11.0  -4.1  -5.9  5.7  -4.2  -8.1  -0.3  -1.5  -4.6  -8.9  -8.6  -2.2  -2.6  -6.1  -7.8  -6.6  -8.2  -6.4  -3.7  -7.0  -0.3  -1.9  -2.7  -11.7  -9.7  -4.9  -19.7  -37.7  -11.9  -19.7  -35.4 
+
+if station S
+  pc_phases_x abcdefghijklmnopqrstuvwxyzABCDEF  -114.9  -131.9  -87.2  -64.9  -28.1  -8.1  36.9  18.7  -86.3  -85.4  -72.1  -68.8  -57.1  -66.3  -69.9  -65.9  -74.1  -63.0  -84.2  -66.6  -75.3  -76.3  -92.5  -94.5  -42.5  -35.5  -51.5  -65.0  -92.3  -71.2  -76.9  -106.3 
+  pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF  103.9  108.9  120.6  160.8  -165.6  -136.2  -137.8  -111.9  124.2  116.7  110.3  130.7  129.1  121.1  122.4  112.7  141.4  140.4  129.7  132.0  107.7  112.9  110.6  110.5  169.5  161.2  168.3  158.4  131.9  151.7  136.2  114.2 
+
+if station T
+  pc_phases_x abcdefghijklmnopqrstuvwxyzABCDEF  70.7  64.3  133.1  73.5  -104.0  -83.1  0.0  0.0  157.3  146.6  148.9  129.7  122.0  102.2  115.0  87.5  10.7  33.6  16.0  138.3  110.1  119.1  125.1  80.4  0.0  0.0  0.0  0.0  69.9  122.5  110.7  76.4 
+  pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF  -30.9  97.5  166.0  64.8  -161.0  -97.7  0.0  0.0  -159.3  -154.0  177.7  125.4  111.9  90.9  77.9  59.7  147.5  172.5  -153.4  -152.3  159.2  132.0  131.5  110.2  0.0  0.0  0.0  0.0  73.4  92.0  78.9  24.4 
+
+
+
+if station I
+  pc_delay_x  0.0
+  pc_delay_y 0.034 * (ns) estimated error is +/- 0.002
+  pc_phase_offset_x  0.0 
+  pc_phase_offset_y -42.7 * (deg) estimated error is +/- 5.3
+
+if station S
+  pc_delay_x  0.0
+  pc_delay_y -0.104 * (ns) estimated error is +/- 0.002
+  pc_phase_offset_x  0.0 
+  pc_phase_offset_y 102.5 * (deg) estimated error is +/- 5.0
+
+if station T
+  pc_delay_x  0.0
+  pc_delay_y 1.074 * (ns) estimated error is +/- 0.002
+  pc_phase_offset_x  0.0 
+  pc_phase_offset_y 91.0 * (deg) estimated error is +/- 7.2
+
+*==========================================================
+* This control file was generated with the script vgoscf_generate.py
+* on Dec-07-0551PM-2026 using the following arguments: 
+* args: Namespace(averaging_scan_limit=10, begin_scan_limit='000-0000', channel_discard_tolerance=30.0, control_file='./c26340.cf', data_directory='./0302/', dtec_thresh=5.0, end_scan_limit='999-9999', nchannel_discard_threshold=5, network_reference_station='I', num_proc=10, output_filename='', quality_lower_limit=5, sigma_cut_factor=3.0, snr_min=15.0, stations='ST', toggle_dump_info=True, use_progress_ticker=True, use_scratch=False, verbosity=2)
+*========================================================== 
