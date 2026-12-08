@@ -33,7 +33,7 @@
       "name": "ISHIOKA",
       "file": "series/station/Is.json",
       "n_series": 111,
-      "n_sessions": 754,
+      "n_sessions": 755,
       "first_epoch": "2020-01-07T18:30:00Z",
       "last_epoch": "2026-12-07T05:30:00Z"
     },
@@ -114,7 +114,7 @@
       "name": "SESHAN13",
       "file": "series/station/S6.json",
       "n_series": 141,
-      "n_sessions": 100,
+      "n_sessions": 101,
       "first_epoch": "2024-02-15T17:30:00Z",
       "last_epoch": "2026-12-03T17:30:00Z"
     },
@@ -123,7 +123,7 @@
       "name": "RAEGSMAR",
       "file": "series/station/Sa.json",
       "n_series": 77,
-      "n_sessions": 143,
+      "n_sessions": 144,
       "first_epoch": "2023-01-25T18:00:00Z",
       "last_epoch": "2026-12-03T17:30:00Z"
     },
@@ -195,7 +195,7 @@
       "name": "RAEGYEB",
       "file": "series/station/Yj.json",
       "n_series": 117,
-      "n_sessions": 225,
+      "n_sessions": 226,
       "first_epoch": "2020-02-20T18:00:00Z",
       "last_epoch": "2026-12-03T17:30:00Z"
     }
