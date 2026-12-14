@@ -33,9 +33,9 @@
       "name": "ISHIOKA",
       "file": "series/station/Is.json",
       "n_series": 111,
-      "n_sessions": 755,
+      "n_sessions": 759,
       "first_epoch": "2020-01-07T18:30:00Z",
-      "last_epoch": "2026-12-07T05:30:00Z"
+      "last_epoch": "2026-12-13T11:30:00Z"
     },
     {
       "code": "K2",
@@ -96,18 +96,18 @@
       "name": "ONSA13NE",
       "file": "series/station/Oe.json",
       "n_series": 81,
-      "n_sessions": 659,
+      "n_sessions": 663,
       "first_epoch": "2020-01-07T18:30:00Z",
-      "last_epoch": "2026-12-06T11:30:00Z"
+      "last_epoch": "2026-12-13T11:30:00Z"
     },
     {
       "code": "Ow",
       "name": "ONSA13SW",
       "file": "series/station/Ow.json",
       "n_series": 92,
-      "n_sessions": 563,
+      "n_sessions": 567,
       "first_epoch": "2020-01-07T18:30:00Z",
-      "last_epoch": "2026-12-06T11:30:00Z"
+      "last_epoch": "2026-12-13T11:30:00Z"
     },
     {
       "code": "S6",
