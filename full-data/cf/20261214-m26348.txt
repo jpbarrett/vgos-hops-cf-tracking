@@ -1,0 +1,87 @@
+*vgos  control file
+
+*==========================================================
+*basic setup
+*==========================================================
+
+dr_win -5.e-6  5.e-6
+sb_win -2.0 2.0
+
+pc_mode multitone
+pc_period 1
+ion_smooth true
+mbd_anchor sbd
+samplers 4 abcdefgh ijklmnop qrstuvwx yzABCDEF
+ref_freq 10680.4
+weak_channel 0.1
+pc_amp_hcode 0.001
+* general ionosphere search parameters:
+ion_npts 75
+ion_win  -100.0 100.0
+
+*==========================================================
+*station sampler delays
+*==========================================================
+if station I *ok
+  sampler_delay_x -135 -140 -155  -160
+  sampler_delay_y -135 -150 -155  -160
+
+if station N *ok
+  sampler_delay_x -20  -20  -35  -45
+  sampler_delay_y -25  -25  -40  -45
+
+if station L *
+  sampler_delay_x  20  5  0  -10
+  sampler_delay_y   5  0 -5  -15
+
+if station V *ok
+  sampler_delay_x  15  15  5  -10
+  sampler_delay_y  15  10  5  -15
+
+if station I
+  pc_phases_x abcdefghijklmnopqrstuvwxyzABCDEF  42.3  22.0  20.5  -12.9  -5.9  -15.2  -19.5  -12.7  9.5  -2.7  12.6  20.2  -2.5  -10.3  -25.5  -29.4  -1.8  6.7  5.1  -15.4  18.6  5.7  8.7  11.7  0.0  -15.1  3.0  -10.0  -2.4  14.5  2.8  -22.4
+  pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF  28.8  19.1  34.3  -31.4  -19.2  -13.9  -15.8  -2.6  -12.7  -2.4  8.4  -5.9  -10.8  1.4  8.5  -26.3  3.7  7.8  1.8  -6.8  29.7  46.5  6.3  -5.7  22.2  31.8  14.5  -43.2  -20.7  7.6  -43.8  -16.8
+
+if station N
+  pc_phases_x abcdefghijklmnopqrstuvwxyzABCDEF  20.4  2.4  3.5  -40.1  -13.2  -14.9  -17.0  26.7  13.6  35.0  27.0  36.9  25.3  7.0  -16.5  -17.7  2.7  0.5  7.2  -14.2  -15.6  -24.2  -32.1  -36.5  -8.6  -13.6  -14.2  9.9  11.2  30.0  8.5  11.0
+  pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF  -38.4  23.8  45.8  -4.2  -32.2  -22.3  -22.8  35.5  23.6  31.4  2.4  31.9  -58.5  -6.1  -29.6  -19.9  87.3  10.1  42.8  0.9  78.7  -24.3  -8.0  -24.9  -29.0  -62.8  -42.6  18.1  -16.0  38.7  23.5  17.5
+
+if station V
+  pc_phases_x abcdefghijklmnopqrstuvwxyzABCDEF  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0
+  pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0
+
+*==========================================================
+* This control file was generated with the script ffres2pcp.py
+* on Dec-15-1145AM-2026 using the following arguments:
+* args: Namespace(control_file='cf_initial', network_reference_station='V', stations='IN', data_directory='.', verbosity=2, num_proc=80, snr_min=12.0, quality_lower_limit=5, dtec_thresh=5.0, begin_scan_limit='000-0000', end_scan_limit='999-9999', sigma_cut_factor=3.0, use_scratch=True, use_progress_ticker=False, output_filename='', averaging_scan_limit=30, toggle_dump_info=True, nchannel_discard_threshold=5, channel_discard_tolerance=15.0, network_reference_station_bline_station='')
+*==========================================================
+
+if station I
+  pc_delay_x  0.0
+  pc_delay_y 0.029 * (ns) estimated error is +/- 0.003
+  pc_phase_offset_x  0.0
+  pc_phase_offset_y -56.4 * (deg) estimated error is +/- 1.8
+
+if station V
+  pc_delay_x  0.0
+  pc_delay_y -0.055 * (ns) estimated error is +/- 0.003
+  pc_phase_offset_x  0.0
+  pc_phase_offset_y 123.2 * (deg) estimated error is +/- 1.8
+
+*==========================================================
+* This control file was generated with the script fourphase.py
+* on Dec-15-1148AM-2026 using the following arguments:
+* args: Namespace(control_file='cf_6396_VIN_pcphases', network_reference_station='V', stations='IN', data_directory='.', verbosity=2, num_proc=80, snr_min=12.0, quality_lower_limit=5, dtec_thresh=5.0, begin_scan_limit='000-0000', end_scan_limit='999-9999', sigma_cut_factor=3.0, use_scratch=True, use_progress_ticker=False, output_filename='', averaging_scan_limit=30, toggle_dump_info=True)
+*==========================================================
+
+if station N
+  pc_delay_x  0.0
+  pc_delay_y -0.087 * (ns) estimated error is +/- 0.004
+  pc_phase_offset_x  0.0
+  pc_phase_offset_y -175.6 * (deg) estimated error is +/- 8.4
+
+*==========================================================
+* This control file was generated with the script fourphase.py
+* on Nov-30-0146PM-2026 using the following arguments:
+* args: Namespace(control_file='cf_6390_VIN_pcphases', network_reference_station='V', stations='IN', data_directory='.', verbosity=2, num_proc=20, snr_min=12.0, quality_lower_limit=5, dtec_thresh=5.0, begin_scan_limit='000-0000', end_scan_limit='999-9999', sigma_cut_factor=3.0, use_scratch=True, use_progress_ticker=True, output_filename='', averaging_scan_limit=30, toggle_dump_info=True)
+*==========================================================
