@@ -1,0 +1,94 @@
+* Fourfit control file for c26347
+
+*==========================================================
+*basic setup
+*==========================================================
+
+sb_win -256.0 256.0
+mb_win -2.0 2.0
+dr_win -5.e-4  5.e-4
+pc_mode multitone
+pc_period 1
+ion_smooth true
+mbd_anchor sbd
+samplers 4 abcdefgh ijklmnop qrstuvwx yzABCDEF
+ref_freq 10680.4
+weak_channel 0.1
+pc_amp_hcode .001
+* general ionosphere search parameters:
+ion_npts 45
+ion_win  -150.0 50.0
+
+
+*==========================================================
+* sampler delays and pc_tonemask
+*==========================================================
+
+if station S
+  pc_tonemask l 4
+
+if station T
+  pc_tonemask dzE 16 16 2
+
+if station I
+  sampler_delay_x -135 -140 -155 -160 
+  sampler_delay_y -135 -150 -155 -160 
+
+if station S
+  sampler_delay_x   95  105   95   80 
+  sampler_delay_y   90   95   90   75 
+
+if station T
+  sampler_delay_x  -25  -15  -25  -35 
+  sampler_delay_y  -40  -25  -30  -45 
+
+
+*==========================================================
+*station pc_phases
+*==========================================================
+if baseline ST
+  skip true
+
+
+
+if station I
+  freqs a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F 
+  pc_phases_x abcdefghijklmnopqrstuvwxyzABCDEF  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0 
+  pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF  -20.1  -19.5  -22.2  -12.7  -1.2  -5.8  -13.4  -17.5  -9.4  -9.7  -5.7  -10.8  -5.0  -3.4  -2.7  -2.3  -7.6  -10.6  -9.1  0.4  -5.8  -2.5  -6.9  -6.2  -19.1  -20.4  -20.2  -27.7  -20.7  -25.3  -29.2  -23.1 
+
+if station S
+  freqs i j k l m n o p q r s t u v w x y z A B C D E F 
+  pc_phases_x abcdefghijklmnopqrstuvwxyzABCDEF  54.1  69.8  60.2  29.1  14.7  2.4  -10.5  -25.6  49.2  44.8  47.4  40.4  44.3  31.7  33.8  23.2  55.6  51.7  50.8  18.8  14.2  24.7  34.3  14.8  30.2  24.4  22.7  31.7  27.6  45.9  48.3  53.1 
+  pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF  158.1  134.8  116.0  66.5  44.6  24.2  -2.5  -16.3  55.3  63.0  54.0  58.4  43.6  33.4  36.9  49.0  20.8  16.0  14.8  11.4  14.1  10.5  11.8  7.8  20.3  17.6  15.9  48.0  56.4  59.2  56.0  50.7 
+
+if station T
+  freqs i j k l m n o p q r s t u v w x y z A B C D E F 
+  pc_phases_x abcdefghijklmnopqrstuvwxyzABCDEF  -147.8  -146.1  -46.0  -115.7  82.7  117.5  58.1  -107.2  -177.8  186.4  -187.9  -175.7  -155.5  -164.9  -153.0  -166.5  146.4  139.6  131.0  -142.8  -160.3  -159.6  176.2  162.8  -136.3  -132.0  -119.2  180.3  153.5  174.0  167.6  163.3 
+  pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF  47.5  -113.7  -29.7  -116.5  20.2  88.9  141.1  149.4  -71.7  -89.0  -97.8  -141.4  -166.8  -183.4  173.8  163.1  -109.5  -96.1  -102.9  -33.3  -56.7  -114.9  -67.4  -88.1  -172.0  -139.9  -108.3  -125.4  142.2  134.3  100.4  87.9 
+
+
+
+
+if station I
+  pc_delay_x  0.0
+  pc_delay_y 0.033 * (ns) estimated error is +/- 0.002
+  pc_phase_offset_x  0.0 
+  pc_phase_offset_y -39.8 * (deg) estimated error is +/- 3.0
+
+if station S
+  pc_delay_x  0.0
+  pc_delay_y -0.096 * (ns) estimated error is +/- 0.002
+  pc_phase_offset_x  0.0 
+  pc_phase_offset_y -33.0 * (deg) estimated error is +/- 2.2
+
+if station T
+  pc_delay_x  0.0
+  pc_delay_y 1.088 * (ns) estimated error is +/- 0.002
+  pc_phase_offset_x  0.0 
+  pc_phase_offset_y 91.0 * (deg) estimated error is +/- 3.9
+
+*==========================================================
+* This control file was generated with the script vgoscf_generate.py
+* on Dec-14-0117AM-2026 using the following arguments: 
+* args: Namespace(averaging_scan_limit=10, begin_scan_limit='000-0000', channel_discard_tolerance=15.0, control_file='./c26347.cf', data_directory='./0300', dtec_thresh=1.0, end_scan_limit='999-9999', nchannel_discard_threshold=5, network_reference_station='I', num_proc=10, output_filename='', quality_lower_limit=5, sigma_cut_factor=3.0, snr_min=30, stations='ST', toggle_dump_info=True, use_progress_ticker=True, use_scratch=False, verbosity=2)
+*========================================================== 
