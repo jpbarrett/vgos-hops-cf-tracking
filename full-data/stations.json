@@ -33,9 +33,9 @@
       "name": "ISHIOKA",
       "file": "series/station/Is.json",
       "n_series": 111,
-      "n_sessions": 764,
+      "n_sessions": 766,
       "first_epoch": "2020-01-07T18:30:00Z",
-      "last_epoch": "2026-12-19T23:30:00Z"
+      "last_epoch": "2026-12-21T05:30:00Z"
     },
     {
       "code": "K2",
@@ -69,18 +69,18 @@
       "name": "MACGO12M",
       "file": "series/station/Mg.json",
       "n_series": 78,
-      "n_sessions": 369,
+      "n_sessions": 370,
       "first_epoch": "2020-01-21T18:00:00Z",
-      "last_epoch": "2026-12-18T17:30:00Z"
+      "last_epoch": "2026-12-21T17:30:00Z"
     },
     {
       "code": "Nn",
       "name": "NYALE13N",
       "file": "series/station/Nn.json",
       "n_series": 78,
-      "n_sessions": 198,
+      "n_sessions": 199,
       "first_epoch": "2022-08-18T18:00:00Z",
-      "last_epoch": "2026-12-14T05:30:00Z"
+      "last_epoch": "2026-12-21T05:30:00Z"
     },
     {
       "code": "Ns",
@@ -114,18 +114,18 @@
       "name": "SESHAN13",
       "file": "series/station/S6.json",
       "n_series": 141,
-      "n_sessions": 101,
+      "n_sessions": 102,
       "first_epoch": "2024-02-15T17:30:00Z",
-      "last_epoch": "2026-12-03T17:30:00Z"
+      "last_epoch": "2026-12-17T17:30:00Z"
     },
     {
       "code": "Sa",
       "name": "RAEGSMAR",
       "file": "series/station/Sa.json",
       "n_series": 77,
-      "n_sessions": 144,
+      "n_sessions": 145,
       "first_epoch": "2023-01-25T18:00:00Z",
-      "last_epoch": "2026-12-03T17:30:00Z"
+      "last_epoch": "2026-12-17T17:30:00Z"
     },
     {
       "code": "T1",
@@ -177,9 +177,9 @@
       "name": "WETTZ13S",
       "file": "series/station/Ws.json",
       "n_series": 113,
-      "n_sessions": 1533,
+      "n_sessions": 1535,
       "first_epoch": "2020-01-09T18:00:00Z",
-      "last_epoch": "2026-12-18T17:30:00Z"
+      "last_epoch": "2026-12-21T17:30:00Z"
     },
     {
       "code": "Yg",
@@ -195,9 +195,9 @@
       "name": "RAEGYEB",
       "file": "series/station/Yj.json",
       "n_series": 117,
-      "n_sessions": 227,
+      "n_sessions": 228,
       "first_epoch": "2020-02-20T18:00:00Z",
-      "last_epoch": "2026-12-10T17:30:00Z"
+      "last_epoch": "2026-12-17T17:30:00Z"
     }
   ],
   "global": {
