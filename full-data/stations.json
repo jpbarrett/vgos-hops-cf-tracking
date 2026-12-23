@@ -6,34 +6,34 @@
       "name": "GGAO12M",
       "file": "series/station/Gs.json",
       "n_series": 79,
-      "n_sessions": 218,
+      "n_sessions": 219,
       "first_epoch": "2020-01-09T18:00:00Z",
-      "last_epoch": "2026-11-11T00:00:00Z"
+      "last_epoch": "2026-11-25T00:00:00Z"
     },
     {
       "code": "Hb",
       "name": "HOBART12",
       "file": "series/station/Hb.json",
       "n_series": 89,
-      "n_sessions": 90,
+      "n_sessions": 91,
       "first_epoch": "2022-01-20T18:00:00Z",
-      "last_epoch": "2026-11-11T00:00:00Z"
+      "last_epoch": "2026-11-25T00:00:00Z"
     },
     {
       "code": "Hv",
       "name": "HARTVGS",
       "file": "series/station/Hv.json",
       "n_series": 76,
-      "n_sessions": 71,
+      "n_sessions": 72,
       "first_epoch": "2024-11-06T12:00:00Z",
-      "last_epoch": "2026-11-11T00:00:00Z"
+      "last_epoch": "2026-11-25T00:00:00Z"
     },
     {
       "code": "Is",
       "name": "ISHIOKA",
       "file": "series/station/Is.json",
       "n_series": 111,
-      "n_sessions": 766,
+      "n_sessions": 768,
       "first_epoch": "2020-01-07T18:30:00Z",
       "last_epoch": "2026-12-21T05:30:00Z"
     },
@@ -51,9 +51,9 @@
       "name": "KATH12M",
       "file": "series/station/Ke.json",
       "n_series": 87,
-      "n_sessions": 84,
+      "n_sessions": 85,
       "first_epoch": "2022-12-14T18:00:00Z",
-      "last_epoch": "2026-11-11T00:00:00Z"
+      "last_epoch": "2026-11-25T00:00:00Z"
     },
     {
       "code": "Mb",
@@ -69,16 +69,16 @@
       "name": "MACGO12M",
       "file": "series/station/Mg.json",
       "n_series": 78,
-      "n_sessions": 370,
+      "n_sessions": 372,
       "first_epoch": "2020-01-21T18:00:00Z",
-      "last_epoch": "2026-12-21T17:30:00Z"
+      "last_epoch": "2026-12-22T17:30:00Z"
     },
     {
       "code": "Nn",
       "name": "NYALE13N",
       "file": "series/station/Nn.json",
       "n_series": 78,
-      "n_sessions": 199,
+      "n_sessions": 200,
       "first_epoch": "2022-08-18T18:00:00Z",
       "last_epoch": "2026-12-21T05:30:00Z"
     },
@@ -87,27 +87,27 @@
       "name": "NYALE13S",
       "file": "series/station/Ns.json",
       "n_series": 76,
-      "n_sessions": 12,
+      "n_sessions": 13,
       "first_epoch": "2025-06-18T00:00:00Z",
-      "last_epoch": "2026-09-10T00:00:00Z"
+      "last_epoch": "2026-11-25T00:00:00Z"
     },
     {
       "code": "Oe",
       "name": "ONSA13NE",
       "file": "series/station/Oe.json",
       "n_series": 81,
-      "n_sessions": 666,
+      "n_sessions": 668,
       "first_epoch": "2020-01-07T18:30:00Z",
-      "last_epoch": "2026-12-19T23:30:00Z"
+      "last_epoch": "2026-12-20T11:30:00Z"
     },
     {
       "code": "Ow",
       "name": "ONSA13SW",
       "file": "series/station/Ow.json",
       "n_series": 92,
-      "n_sessions": 570,
+      "n_sessions": 572,
       "first_epoch": "2020-01-07T18:30:00Z",
-      "last_epoch": "2026-12-19T23:30:00Z"
+      "last_epoch": "2026-12-20T11:30:00Z"
     },
     {
       "code": "S6",
@@ -123,7 +123,7 @@
       "name": "RAEGSMAR",
       "file": "series/station/Sa.json",
       "n_series": 77,
-      "n_sessions": 145,
+      "n_sessions": 146,
       "first_epoch": "2023-01-25T18:00:00Z",
       "last_epoch": "2026-12-17T17:30:00Z"
     },
@@ -159,27 +159,27 @@
       "name": "WESTFORD",
       "file": "series/station/Wf.json",
       "n_series": 82,
-      "n_sessions": 212,
+      "n_sessions": 213,
       "first_epoch": "2020-01-09T18:00:00Z",
-      "last_epoch": "2026-11-11T00:00:00Z"
+      "last_epoch": "2026-11-25T00:00:00Z"
     },
     {
       "code": "Wn",
       "name": "WETTZ13N",
       "file": "series/station/Wn.json",
       "n_series": 87,
-      "n_sessions": 166,
+      "n_sessions": 167,
       "first_epoch": "2024-09-18T12:00:00Z",
-      "last_epoch": "2026-11-11T00:00:00Z"
+      "last_epoch": "2026-11-25T00:00:00Z"
     },
     {
       "code": "Ws",
       "name": "WETTZ13S",
       "file": "series/station/Ws.json",
       "n_series": 113,
-      "n_sessions": 1535,
+      "n_sessions": 1537,
       "first_epoch": "2020-01-09T18:00:00Z",
-      "last_epoch": "2026-12-21T17:30:00Z"
+      "last_epoch": "2026-12-22T17:30:00Z"
     },
     {
       "code": "Yg",
@@ -195,7 +195,7 @@
       "name": "RAEGYEB",
       "file": "series/station/Yj.json",
       "n_series": 117,
-      "n_sessions": 228,
+      "n_sessions": 229,
       "first_epoch": "2020-02-20T18:00:00Z",
       "last_epoch": "2026-12-17T17:30:00Z"
     }
