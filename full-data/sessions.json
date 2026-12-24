@@ -2193,5 +2193,6 @@
 {"id":"20261220-c26354","code":"c26354","epoch":"2026-12-20T11:30:00Z","type":"VGOS-INT-C","correlator":"GSI","report_format":"3","stations":["Is","Oe","Ow"],"correlated":{"Is":196,"Oe":98,"Ow":98},"offsets_not_set":[],"cf":"cf/20261220-c26354.txt"},
 {"id":"20261221-m26355","code":"m26355","epoch":"2026-12-21T05:30:00Z","type":"VGOS-INT-M","correlator":"BONN","report_format":"3","stations":["Is","Nn","Ws"],"correlated":{"Is":148,"Nn":148,"Ws":148},"offsets_not_set":[],"cf":"cf/20261221-m26355.txt"},
 {"id":"20261221-s26355","code":"s26355","epoch":"2026-12-21T17:30:00Z","type":"VGOS-INT-S","correlator":"WACO","report_format":"3","stations":["Mg","Ws"],"correlated":{"Mg":78,"Ws":78},"offsets_not_set":[],"cf":"cf/20261221-s26355.txt"},
-{"id":"20261222-s26356","code":"s26356","epoch":"2026-12-22T17:30:00Z","type":"VGOS-INT-S","correlator":"WACO","report_format":"3","stations":["Mg","Ws"],"correlated":{"Mg":79,"Ws":79},"offsets_not_set":[],"cf":"cf/20261222-s26356.txt"}
+{"id":"20261222-s26356","code":"s26356","epoch":"2026-12-22T17:30:00Z","type":"VGOS-INT-S","correlator":"WACO","report_format":"3","stations":["Mg","Ws"],"correlated":{"Mg":79,"Ws":79},"offsets_not_set":[],"cf":"cf/20261222-s26356.txt"},
+{"id":"20261223-s26357","code":"s26357","epoch":"2026-12-23T17:30:00Z","type":"VGOS-INT-S","correlator":"WACO","report_format":"3","stations":["Gs","Ws"],"correlated":{"Gs":76,"Ws":76},"offsets_not_set":[],"cf":"cf/20261223-s26357.txt"}
 ]}
