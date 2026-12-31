@@ -1,0 +1,117 @@
+*==========================================================
+*basic setup
+*==========================================================
+
+dr_win -5.e-6  5.e-6
+sb_win -2.0 2.0
+
+pc_mode multitone
+pc_period 1
+ion_smooth true
+mbd_anchor sbd
+samplers 4 abcdefgh ijklmnop qrstuvwx yzABCDEF
+ref_freq 10680.40
+weak_channel 0.1
+pc_amp_hcode 0.001
+* general ionosphere ßsearch parameters:
+ion_npts 75
+ion_win  -100.0 100.0
+
+if station M
+  pc_amp_hcode 0.0001
+
+if station M
+  sampler_delay_x 50 215 215 215
+  sampler_delay_y 50 215 215 215
+
+if station W
+  sampler_delay_x     0   -15   -25   -30
+  sampler_delay_y   -10   -20   -30   -35
+
+if station V
+  sampler_delay_x 15  10   5  -10
+  sampler_delay_y 15  10   0  -15
+
+if station G
+  sampler_delay_x -340 -55 -50 -55
+  sampler_delay_y -345 -55 -55 -55
+
+*==========================================================
+* This control file was generated with the script ffres2pcp.py
+* on Dec-24-1037AM-2026 using the following arguments:
+* args: Namespace(control_file='../../cf', network_reference_station='G', stations='V', data_directory='.', verbosity=2, num_proc=256, snr_min=12.0, quality_lower_limit=5, dtec_thresh=5.0, begin_scan_limit='000-0000', end_scan_limit='999-9999', sigma_cut_factor=3.0, use_scratch=True, use_progress_ticker=True, output_filename='cf-pcphases', averaging_scan_limit=30, toggle_dump_info=True, nchannel_discard_threshold=5, channel_discard_tolerance=15.0)
+*==========================================================
+
+*==========================================================
+* This control file was generated with the script fourphase.py
+* on Dec-24-1038AM-2026 using the following arguments:
+* args: Namespace(control_file='cf-pcphases', network_reference_station='G', stations='V', data_directory='.', verbosity=2, num_proc=256, snr_min=12.0, quality_lower_limit=5, dtec_thresh=5.0, begin_scan_limit='000-0000', end_scan_limit='999-9999', sigma_cut_factor=3.0, use_scratch=True, use_progress_ticker=True, output_filename='cf-pstokes', averaging_scan_limit=30, toggle_dump_info=True)
+*==========================================================
+
+*==========================================================
+* This control file was generated with the script ffres2pcp.py
+* on Dec-25-0847AM-2026 using the following arguments:
+* args: Namespace(control_file='../../cf', network_reference_station='G', stations='V', data_directory='.', verbosity=2, num_proc=256, snr_min=12.0, quality_lower_limit=5, dtec_thresh=5.0, begin_scan_limit='000-0000', end_scan_limit='999-9999', sigma_cut_factor=3.0, use_scratch=True, use_progress_ticker=True, output_filename='cf-pcphases', averaging_scan_limit=30, toggle_dump_info=True, nchannel_discard_threshold=5, channel_discard_tolerance=15.0)
+*==========================================================
+
+*==========================================================
+* This control file was generated with the script fourphase.py
+* on Dec-25-0848AM-2026 using the following arguments:
+* args: Namespace(control_file='cf-pcphases', network_reference_station='G', stations='V', data_directory='.', verbosity=2, num_proc=256, snr_min=12.0, quality_lower_limit=5, dtec_thresh=5.0, begin_scan_limit='000-0000', end_scan_limit='999-9999', sigma_cut_factor=3.0, use_scratch=True, use_progress_ticker=True, output_filename='cf-pstokes', averaging_scan_limit=30, toggle_dump_info=True)
+*==========================================================
+
+*==========================================================
+* This control file was generated with the script ffres2pcp.py
+* on Dec-29-0624AM-2026 using the following arguments:
+* args: Namespace(control_file='../../cf', network_reference_station='G', stations='V', data_directory='.', verbosity=2, num_proc=256, snr_min=12.0, quality_lower_limit=5, dtec_thresh=5.0, begin_scan_limit='000-0000', end_scan_limit='999-9999', sigma_cut_factor=3.0, use_scratch=True, use_progress_ticker=True, output_filename='cf-pcphases', averaging_scan_limit=30, toggle_dump_info=True, nchannel_discard_threshold=5, channel_discard_tolerance=15.0)
+*==========================================================
+
+*==========================================================
+* This control file was generated with the script fourphase.py
+* on Dec-29-0625AM-2026 using the following arguments:
+* args: Namespace(control_file='cf-pcphases', network_reference_station='G', stations='V', data_directory='.', verbosity=2, num_proc=256, snr_min=12.0, quality_lower_limit=5, dtec_thresh=5.0, begin_scan_limit='000-0000', end_scan_limit='999-9999', sigma_cut_factor=3.0, use_scratch=True, use_progress_ticker=True, output_filename='cf-pstokes', averaging_scan_limit=30, toggle_dump_info=True)
+*==========================================================
+
+*==========================================================
+* This control file was generated with the script ffres2pcp.py
+* on Dec-30-0347AM-2026 using the following arguments:
+* args: Namespace(control_file='../../cf', network_reference_station='G', stations='V', data_directory='.', verbosity=2, num_proc=256, snr_min=12.0, quality_lower_limit=5, dtec_thresh=5.0, begin_scan_limit='000-0000', end_scan_limit='999-9999', sigma_cut_factor=3.0, use_scratch=True, use_progress_ticker=True, output_filename='cf-pcphases', averaging_scan_limit=30, toggle_dump_info=True, nchannel_discard_threshold=5, channel_discard_tolerance=15.0)
+*==========================================================
+
+*==========================================================
+* This control file was generated with the script fourphase.py
+* on Dec-30-0348AM-2026 using the following arguments:
+* args: Namespace(control_file='cf-pcphases', network_reference_station='G', stations='V', data_directory='.', verbosity=2, num_proc=256, snr_min=12.0, quality_lower_limit=5, dtec_thresh=5.0, begin_scan_limit='000-0000', end_scan_limit='999-9999', sigma_cut_factor=3.0, use_scratch=True, use_progress_ticker=True, output_filename='cf-pstokes', averaging_scan_limit=30, toggle_dump_info=True)
+*==========================================================
+
+if station G
+  pc_phases_x abcdefghijklmnopqrstuvwxyzABCDEF  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0
+  pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0
+
+if station V
+  pc_phases_x abcdefghijklmnopqrstuvwxyzABCDEF  -51.8  -30.5  -33.9  23.5  35.2  13.2  31.4  31.1  -9.5  8.4  -10.3  -2.8  11.4  4.2  -0.2  23.3  -8.8  -19.0  -21.6  -5.6  -5.7  -22.1  -0.8  -0.3  18.0  47.8  56.2  14.0  42.8  6.9  8.7  -29.8
+  pc_phases_y abcdefghijklmnopqrstuvwxyzABCDEF  -49.7  -39.7  -24.5  8.2  25.6  35.3  35.5  22.0  2.7  -0.2  -15.7  -15.0  -2.6  -3.4  12.2  24.3  0.6  1.4  0.8  -0.7  -3.7  -16.5  -17.9  -24.1  25.6  -4.5  49.8  34.6  -15.7  -18.8  -25.9  8.8
+
+*==========================================================
+* This control file was generated with the script ffres2pcp.py
+* on Dec-31-0329AM-2026 using the following arguments:
+* args: Namespace(control_file='../../cf', network_reference_station='G', stations='V', data_directory='.', verbosity=2, num_proc=256, snr_min=12.0, quality_lower_limit=5, dtec_thresh=5.0, begin_scan_limit='000-0000', end_scan_limit='999-9999', sigma_cut_factor=3.0, use_scratch=True, use_progress_ticker=True, output_filename='cf-pcphases', averaging_scan_limit=30, toggle_dump_info=True, nchannel_discard_threshold=5, channel_discard_tolerance=15.0)
+*==========================================================
+
+if station G
+  pc_delay_x  0.0
+  pc_delay_y 1.554 * (ns) estimated error is +/- 0.001
+  pc_phase_offset_x  0.0
+  pc_phase_offset_y -139.3 * (deg) estimated error is +/- 1.9
+
+if station V
+  pc_delay_x  0.0
+  pc_delay_y -0.057 * (ns) estimated error is +/- 0.001
+  pc_phase_offset_x  0.0
+  pc_phase_offset_y 113.7 * (deg) estimated error is +/- 1.9
+
+*==========================================================
+* This control file was generated with the script fourphase.py
+* on Dec-31-0330AM-2026 using the following arguments:
+* args: Namespace(control_file='cf-pcphases', network_reference_station='G', stations='V', data_directory='.', verbosity=2, num_proc=256, snr_min=12.0, quality_lower_limit=5, dtec_thresh=5.0, begin_scan_limit='000-0000', end_scan_limit='999-9999', sigma_cut_factor=3.0, use_scratch=True, use_progress_ticker=True, output_filename='cf-pstokes', averaging_scan_limit=30, toggle_dump_info=True)
+*==========================================================

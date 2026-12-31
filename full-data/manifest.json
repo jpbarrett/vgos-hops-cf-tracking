@@ -1,20 +1,20 @@
 {
   "schema_version": 3,
   "name": "VGOS",
-  "generated_at": "2026-12-30T18:05:46Z",
-  "data_hash": "sha256:6820fe34d21f395f6991657dc95c4793cd3009614d4559dc63c34d9da532c757",
+  "generated_at": "2026-12-31T18:05:48Z",
+  "data_hash": "sha256:17487d7996b871442fb20e42f55260f6f67335ecd12b9ce8b82d1b61b215b42e",
   "source": {
     "commit": "42fe2f546418f2fe73b53446d4e496884aff75b2",
     "dirty": false
   },
   "coverage": {
     "first_epoch": "2020-01-07T18:30:00Z",
-    "last_epoch": "2026-12-29T17:30:00Z",
-    "n_sessions": 2200,
+    "last_epoch": "2026-12-30T17:30:00Z",
+    "n_sessions": 2201,
     "n_stations": 22,
     "n_series": 2019,
-    "n_points": 554212,
-    "n_control_files": 2200,
+    "n_points": 554375,
+    "n_control_files": 2201,
     "n_sessions_by_type": {
       "VGOS-24INT-S": 13,
       "VGOS-INT-A": 1104,
@@ -23,7 +23,7 @@
       "VGOS-INT-D": 14,
       "VGOS-INT-G": 115,
       "VGOS-INT-M": 125,
-      "VGOS-INT-S": 171,
+      "VGOS-INT-S": 172,
       "VGOS-INT-TST": 1,
       "VGOS-OPS": 208,
       "VGOS-RD": 29
